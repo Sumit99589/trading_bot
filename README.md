@@ -33,7 +33,7 @@ crossover strategy with ATR-based stops, trailing stops, and full risk managemen
 ## Installation
 
 ```bash
-git clone <repo>
+git clone https://github.com/Sumit99589/trading_bot.git
 cd trading_bot
 
 # Create and activate a virtual environment

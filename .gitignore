@@ -1,0 +1,39 @@
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ── Virtual Environment ─────────────────────────────────────────────────────
+.venv/
+venv/
+ENV/
+env/
+
+# ── Environment Variables (secrets) ─────────────────────────────────────────
+.env
+
+# ── IDE / Editor ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Runtime / Generated Files ────────────────────────────────────────────────
+bot.log
+trades.db
+
+# ── Backtest Outputs ─────────────────────────────────────────────────────────
+backtest_*.csv
+equity_curve_*.png
+
+# ── OS Files ─────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Distribution / Packaging ────────────────────────────────────────────────
+dist/
+build/
+*.egg-info/
+*.egg
